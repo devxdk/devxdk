@@ -1,0 +1,14 @@
+{
+  "component": "nginx",
+  "epoch": 1,
+  "line": "1.30",
+  "ordering_kind": "built",
+  "platform": "darwin/amd64",
+  "provider": "devxdk-nginx-unix",
+  "revision": 1,
+  "sha256": "72a66ebf937867769f5583caa9d10bed2fc166287e776cccfa928fad2aca6717",
+  "size_bytes": 2976522,
+  "source_version": "1.30.8",
+  "url": "https://github.com/devxdk/devxdk/releases/download/nginx-1.30.8/nginx-1.30.8-darwin-amd64.tar.gz",
+  "version": "1.30.8"
+}
