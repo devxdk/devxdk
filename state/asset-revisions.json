@@ -188,6 +188,38 @@
           "status": "active",
           "url": "https://github.com/devxdk/devxdk/releases/download/nginx-1.30.7/nginx-1.30.7-linux-amd64.tar.gz"
         }
+      },
+      "1.30.8": {
+        "darwin/amd64": {
+          "channel": "stable",
+          "epoch": 1,
+          "key": "1",
+          "kind": "built",
+          "line": "1.30",
+          "provider": "devxdk-nginx-unix",
+          "released_at": "2026-11-30",
+          "revoked": false,
+          "sha256": "72a66ebf937867769f5583caa9d10bed2fc166287e776cccfa928fad2aca6717",
+          "size_bytes": 2976522,
+          "source_version": "1.30.8",
+          "status": "active",
+          "url": "https://github.com/devxdk/devxdk/releases/download/nginx-1.30.8/nginx-1.30.8-darwin-amd64.tar.gz"
+        },
+        "linux/amd64": {
+          "channel": "stable",
+          "epoch": 1,
+          "key": "1",
+          "kind": "built",
+          "line": "1.30",
+          "provider": "devxdk-nginx-unix",
+          "released_at": "2026-11-30",
+          "revoked": false,
+          "sha256": "152554c033157da66c80816e2d6a6dd30b70c2ab857755ce5f8e8c4a9a0f1b1e",
+          "size_bytes": 5690028,
+          "source_version": "1.30.8",
+          "status": "active",
+          "url": "https://github.com/devxdk/devxdk/releases/download/nginx-1.30.8/nginx-1.30.8-linux-amd64.tar.gz"
+        }
       }
     },
     "php": {
