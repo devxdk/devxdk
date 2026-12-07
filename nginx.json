@@ -2,7 +2,7 @@
   "name": "nginx",
   "display_name": "Nginx",
   "kind": "service",
-  "revision": 6,
+  "revision": 7,
   "releases": [
     {
       "version": "1.30.8",
@@ -18,6 +18,11 @@
           "url": "https://github.com/devxdk/devxdk/releases/download/nginx-1.30.8/nginx-1.30.8-darwin-amd64.tar.gz",
           "sha256": "72a66ebf937867769f5583caa9d10bed2fc166287e776cccfa928fad2aca6717",
           "size_bytes": 2976522
+        },
+        "darwin/arm64": {
+          "url": "https://github.com/devxdk/devxdk/releases/download/nginx-1.30.8/nginx-1.30.8-darwin-arm64.tar.gz",
+          "sha256": "4a575e83ff4bb0b792cc2455d184afd81ad8705fa7231e546ca1ad8650f13e2d",
+          "size_bytes": 3245947
         }
       }
     },
