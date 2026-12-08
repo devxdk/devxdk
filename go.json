@@ -2,32 +2,32 @@
   "name": "go",
   "display_name": "Go",
   "kind": "runtime",
-  "revision": 5,
+  "revision": 6,
   "releases": [
     {
-      "version": "1.27.4",
+      "version": "1.27.5",
       "channel": "stable",
       "released_at": "",
       "platforms": {
         "windows/amd64": {
-          "url": "https://go.dev/dl/go1.27.4.windows-amd64.zip",
-          "sha256": "178ab98950ac69ab25069307dc6ade79f3816e414cce95b4da166a115cde1e7e",
-          "size_bytes": 79077744
+          "url": "https://go.dev/dl/go1.27.5.windows-amd64.zip",
+          "sha256": "d32fac0b088b92c35df5c230fd5e8a71f3b68c5196c5c53dd349cbcb989e1847",
+          "size_bytes": 79174232
         },
         "linux/amd64": {
-          "url": "https://go.dev/dl/go1.27.4.linux-amd64.tar.gz",
-          "sha256": "7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840",
-          "size_bytes": 70680823
+          "url": "https://go.dev/dl/go1.27.5.linux-amd64.tar.gz",
+          "sha256": "174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91",
+          "size_bytes": 70771336
         },
         "darwin/amd64": {
-          "url": "https://go.dev/dl/go1.27.4.darwin-amd64.tar.gz",
-          "sha256": "2b799377704ef12db39bd254995d5c348c9cc8d86562ca817724390e56c38f43",
-          "size_bytes": 71756705
+          "url": "https://go.dev/dl/go1.27.5.darwin-amd64.tar.gz",
+          "sha256": "830cfc7aa9cac957f03908131bee2a0e0e5d5b22f1596e2b5dcdd8740e1ee597",
+          "size_bytes": 71849432
         },
         "darwin/arm64": {
-          "url": "https://go.dev/dl/go1.27.4.darwin-arm64.tar.gz",
-          "sha256": "91a44a2b8a716600ad94a4f143e156116620db8828086a6e3602291be9bd0bb4",
-          "size_bytes": 68231011
+          "url": "https://go.dev/dl/go1.27.5.darwin-arm64.tar.gz",
+          "sha256": "fc3e42ad253316ca380b8c79650e5949a2070035240bcba14020400eef19d2b0",
+          "size_bytes": 68324942
         }
       }
     }
