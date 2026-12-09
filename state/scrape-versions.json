@@ -4,7 +4,7 @@
       "2": {
         "any": {
           "epoch": 1,
-          "floor_version": "2.11.3",
+          "floor_version": "2.11.4",
           "provider": "getcomposer",
           "revoked": [],
           "status": "active",
@@ -12,10 +12,10 @@
             {
               "channel": "stable",
               "released_at": "",
-              "sha256": "04f8b003da4e3a2459056591fbfebd02b4dc3e5adeb158616b90cf55a65113ec",
-              "size_bytes": 3820169,
-              "url": "https://getcomposer.org/download/2.11.3/composer.phar",
-              "version": "2.11.3"
+              "sha256": "564e8ef1c09f08d3e3244b652e61379ee5153a8ea014debce0490ac9f81ec8de",
+              "size_bytes": 3846884,
+              "url": "https://getcomposer.org/download/2.11.4/composer.phar",
+              "version": "2.11.4"
             }
           ]
         }
@@ -444,69 +444,69 @@
       "24": {
         "darwin/amd64": {
           "epoch": 1,
-          "floor_version": "24.23.0",
+          "floor_version": "24.24.0",
           "provider": "nodejs",
           "revoked": [],
           "status": "active",
           "tuples": [
             {
               "channel": "lts",
-              "released_at": "2026-11-30",
-              "sha256": "fea7684ed898b204119a840a8283e7062eb61c5a185c1965996d2ebfc36ef666",
-              "size_bytes": 54567909,
-              "url": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-darwin-x64.tar.gz",
-              "version": "24.23.0"
+              "released_at": "2026-12-07",
+              "sha256": "584e8ea7a28ae61bd74d550c23883026b6febf7c0def35588a0ff62128875272",
+              "size_bytes": 54598457,
+              "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-x64.tar.gz",
+              "version": "24.24.0"
             }
           ]
         },
         "darwin/arm64": {
           "epoch": 1,
-          "floor_version": "24.23.0",
+          "floor_version": "24.24.0",
           "provider": "nodejs",
           "revoked": [],
           "status": "active",
           "tuples": [
             {
               "channel": "lts",
-              "released_at": "2026-11-30",
-              "sha256": "fceeebf57c1f4f18aa6aa92114e60e3a55fa8a31210fffac52a2886b24a957c6",
-              "size_bytes": 53173205,
-              "url": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-darwin-arm64.tar.gz",
-              "version": "24.23.0"
+              "released_at": "2026-12-07",
+              "sha256": "a729e07b7a04780eaf657544ab0a6d6c25a64a06f835cbc4caf50d9fe4126e14",
+              "size_bytes": 53188409,
+              "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-arm64.tar.gz",
+              "version": "24.24.0"
             }
           ]
         },
         "linux/amd64": {
           "epoch": 1,
-          "floor_version": "24.23.0",
+          "floor_version": "24.24.0",
           "provider": "nodejs",
           "revoked": [],
           "status": "active",
           "tuples": [
             {
               "channel": "lts",
-              "released_at": "2026-11-30",
-              "sha256": "87245483164e626bcc267117435d5642609c53df37a26cc51d9545cc9956b49a",
-              "size_bytes": 58497812,
-              "url": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-x64.tar.gz",
-              "version": "24.23.0"
+              "released_at": "2026-12-07",
+              "sha256": "dde10a3a9dc4b3a942ecd0aef322dd9ed3ad869eebe7988cfba8101efd6ea937",
+              "size_bytes": 58536341,
+              "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.gz",
+              "version": "24.24.0"
             }
           ]
         },
         "windows/amd64": {
           "epoch": 1,
-          "floor_version": "24.23.0",
+          "floor_version": "24.24.0",
           "provider": "nodejs",
           "revoked": [],
           "status": "active",
           "tuples": [
             {
               "channel": "lts",
-              "released_at": "2026-11-30",
-              "sha256": "7f8cb5585b380e593928948c25f94dedea987f5f5a8d51fbbf3b2a1511cc8772",
-              "size_bytes": 37837704,
-              "url": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-win-x64.zip",
-              "version": "24.23.0"
+              "released_at": "2026-12-07",
+              "sha256": "97cde0e6f2bfc44422cdb37ea507ca06f257b8bd70852ee532d44684e46561fc",
+              "size_bytes": 37858374,
+              "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-win-x64.zip",
+              "version": "24.24.0"
             }
           ]
         }

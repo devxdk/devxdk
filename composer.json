@@ -2,17 +2,17 @@
   "name": "composer",
   "display_name": "Composer",
   "kind": "runtime",
-  "revision": 6,
+  "revision": 7,
   "releases": [
     {
-      "version": "2.11.3",
+      "version": "2.11.4",
       "channel": "stable",
       "released_at": "",
       "platforms": {
         "any": {
-          "url": "https://getcomposer.org/download/2.11.3/composer.phar",
-          "sha256": "04f8b003da4e3a2459056591fbfebd02b4dc3e5adeb158616b90cf55a65113ec",
-          "size_bytes": 3820169
+          "url": "https://getcomposer.org/download/2.11.4/composer.phar",
+          "sha256": "564e8ef1c09f08d3e3244b652e61379ee5153a8ea014debce0490ac9f81ec8de",
+          "size_bytes": 3846884
         }
       }
     }

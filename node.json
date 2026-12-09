@@ -2,32 +2,32 @@
   "name": "node",
   "display_name": "Node.js",
   "kind": "runtime",
-  "revision": 8,
+  "revision": 9,
   "releases": [
     {
-      "version": "24.23.0",
+      "version": "24.24.0",
       "channel": "lts",
-      "released_at": "2026-11-30",
+      "released_at": "2026-12-07",
       "platforms": {
         "windows/amd64": {
-          "url": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-win-x64.zip",
-          "sha256": "7f8cb5585b380e593928948c25f94dedea987f5f5a8d51fbbf3b2a1511cc8772",
-          "size_bytes": 37837704
+          "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-win-x64.zip",
+          "sha256": "97cde0e6f2bfc44422cdb37ea507ca06f257b8bd70852ee532d44684e46561fc",
+          "size_bytes": 37858374
         },
         "linux/amd64": {
-          "url": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-x64.tar.gz",
-          "sha256": "87245483164e626bcc267117435d5642609c53df37a26cc51d9545cc9956b49a",
-          "size_bytes": 58497812
+          "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.gz",
+          "sha256": "dde10a3a9dc4b3a942ecd0aef322dd9ed3ad869eebe7988cfba8101efd6ea937",
+          "size_bytes": 58536341
         },
         "darwin/amd64": {
-          "url": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-darwin-x64.tar.gz",
-          "sha256": "fea7684ed898b204119a840a8283e7062eb61c5a185c1965996d2ebfc36ef666",
-          "size_bytes": 54567909
+          "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-x64.tar.gz",
+          "sha256": "584e8ea7a28ae61bd74d550c23883026b6febf7c0def35588a0ff62128875272",
+          "size_bytes": 54598457
         },
         "darwin/arm64": {
-          "url": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-darwin-arm64.tar.gz",
-          "sha256": "fceeebf57c1f4f18aa6aa92114e60e3a55fa8a31210fffac52a2886b24a957c6",
-          "size_bytes": 53173205
+          "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-arm64.tar.gz",
+          "sha256": "a729e07b7a04780eaf657544ab0a6d6c25a64a06f835cbc4caf50d9fe4126e14",
+          "size_bytes": 53188409
         }
       }
     }
