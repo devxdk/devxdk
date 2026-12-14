@@ -2,8 +2,30 @@
   "name": "python",
   "display_name": "Python",
   "kind": "runtime",
-  "revision": 4,
+  "revision": 5,
   "releases": [
+    {
+      "version": "3.14.11",
+      "channel": "stable",
+      "released_at": "2026-12-14",
+      "platforms": {
+        "linux/amd64": {
+          "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.14.11%2B20261211-x86_64-unknown-linux-gnu-install_only.tar.gz",
+          "sha256": "f6950575f0de7fd0ef59a93842fbaa104d1261b72c5264e03ca36bd5ffb08b09",
+          "size_bytes": 68343532
+        },
+        "darwin/amd64": {
+          "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.14.11%2B20261211-x86_64-apple-darwin-install_only.tar.gz",
+          "sha256": "067abf4b71995b7f00f86039caffad7e6cdf7589ab30d70a08aecde139b218bd",
+          "size_bytes": 24106752
+        },
+        "darwin/arm64": {
+          "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.14.11%2B20261211-aarch64-apple-darwin-install_only.tar.gz",
+          "sha256": "a1dc7f402ad6c4939b080bf2d63ba9cd2b1a47d33d21402cec1f97c58a5d89f6",
+          "size_bytes": 24246249
+        }
+      }
+    },
     {
       "version": "3.14.10",
       "channel": "stable",

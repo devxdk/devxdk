@@ -235,6 +235,53 @@
           "status": "active",
           "url": "https://github.com/devxdk/devxdk/releases/download/nginx-1.30.8/nginx-1.30.8-linux-amd64.tar.gz"
         }
+      },
+      "1.30.9": {
+        "darwin/amd64": {
+          "channel": "stable",
+          "epoch": 1,
+          "key": "1",
+          "kind": "built",
+          "line": "1.30",
+          "provider": "devxdk-nginx-unix",
+          "released_at": "2026-12-14",
+          "revoked": false,
+          "sha256": "3d5b7711f960e821b0e7e8de95ffb73369dc72353fbf7b6d495fe80b72850b80",
+          "size_bytes": 2976813,
+          "source_version": "1.30.9",
+          "status": "active",
+          "url": "https://github.com/devxdk/devxdk/releases/download/nginx-1.30.9/nginx-1.30.9-darwin-amd64.tar.gz"
+        },
+        "darwin/arm64": {
+          "channel": "stable",
+          "epoch": 1,
+          "key": "1",
+          "kind": "built",
+          "line": "1.30",
+          "provider": "devxdk-nginx-unix",
+          "released_at": "2026-12-14",
+          "revoked": false,
+          "sha256": "9b8b5f164846fa2e2d2c2e6c739d3907c2bb3e439a494b5910b3fcf0e16cc390",
+          "size_bytes": 3246307,
+          "source_version": "1.30.9",
+          "status": "active",
+          "url": "https://github.com/devxdk/devxdk/releases/download/nginx-1.30.9/nginx-1.30.9-darwin-arm64.tar.gz"
+        },
+        "linux/amd64": {
+          "channel": "stable",
+          "epoch": 1,
+          "key": "1",
+          "kind": "built",
+          "line": "1.30",
+          "provider": "devxdk-nginx-unix",
+          "released_at": "2026-12-14",
+          "revoked": false,
+          "sha256": "04a1acf0fd80922258bd611de49a5b9e21ec97edaa16144854a4f5096f03e101",
+          "size_bytes": 5691553,
+          "source_version": "1.30.9",
+          "status": "active",
+          "url": "https://github.com/devxdk/devxdk/releases/download/nginx-1.30.9/nginx-1.30.9-linux-amd64.tar.gz"
+        }
       }
     },
     "php": {
@@ -1007,6 +1054,53 @@
           "source_version": "3.14.10",
           "status": "active",
           "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.14.10%2B20261026-x86_64-unknown-linux-gnu-install_only.tar.gz"
+        }
+      },
+      "3.14.11": {
+        "darwin/amd64": {
+          "channel": "stable",
+          "epoch": 1,
+          "key": "3.14.11",
+          "kind": "adopted",
+          "line": "3.14",
+          "provider": "astral",
+          "released_at": "2026-12-14",
+          "revoked": false,
+          "sha256": "067abf4b71995b7f00f86039caffad7e6cdf7589ab30d70a08aecde139b218bd",
+          "size_bytes": 24106752,
+          "source_version": "3.14.11",
+          "status": "active",
+          "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.14.11%2B20261211-x86_64-apple-darwin-install_only.tar.gz"
+        },
+        "darwin/arm64": {
+          "channel": "stable",
+          "epoch": 1,
+          "key": "3.14.11",
+          "kind": "adopted",
+          "line": "3.14",
+          "provider": "astral",
+          "released_at": "2026-12-14",
+          "revoked": false,
+          "sha256": "a1dc7f402ad6c4939b080bf2d63ba9cd2b1a47d33d21402cec1f97c58a5d89f6",
+          "size_bytes": 24246249,
+          "source_version": "3.14.11",
+          "status": "active",
+          "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.14.11%2B20261211-aarch64-apple-darwin-install_only.tar.gz"
+        },
+        "linux/amd64": {
+          "channel": "stable",
+          "epoch": 1,
+          "key": "3.14.11",
+          "kind": "adopted",
+          "line": "3.14",
+          "provider": "astral",
+          "released_at": "2026-12-14",
+          "revoked": false,
+          "sha256": "f6950575f0de7fd0ef59a93842fbaa104d1261b72c5264e03ca36bd5ffb08b09",
+          "size_bytes": 68343532,
+          "source_version": "3.14.11",
+          "status": "active",
+          "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.14.11%2B20261211-x86_64-unknown-linux-gnu-install_only.tar.gz"
         }
       },
       "3.14.6": {

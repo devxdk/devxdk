@@ -2,8 +2,30 @@
   "name": "nginx",
   "display_name": "Nginx",
   "kind": "service",
-  "revision": 7,
+  "revision": 8,
   "releases": [
+    {
+      "version": "1.30.9",
+      "channel": "stable",
+      "released_at": "2026-12-14",
+      "platforms": {
+        "linux/amd64": {
+          "url": "https://github.com/devxdk/devxdk/releases/download/nginx-1.30.9/nginx-1.30.9-linux-amd64.tar.gz",
+          "sha256": "04a1acf0fd80922258bd611de49a5b9e21ec97edaa16144854a4f5096f03e101",
+          "size_bytes": 5691553
+        },
+        "darwin/amd64": {
+          "url": "https://github.com/devxdk/devxdk/releases/download/nginx-1.30.9/nginx-1.30.9-darwin-amd64.tar.gz",
+          "sha256": "3d5b7711f960e821b0e7e8de95ffb73369dc72353fbf7b6d495fe80b72850b80",
+          "size_bytes": 2976813
+        },
+        "darwin/arm64": {
+          "url": "https://github.com/devxdk/devxdk/releases/download/nginx-1.30.9/nginx-1.30.9-darwin-arm64.tar.gz",
+          "sha256": "9b8b5f164846fa2e2d2c2e6c739d3907c2bb3e439a494b5910b3fcf0e16cc390",
+          "size_bytes": 3246307
+        }
+      }
+    },
     {
       "version": "1.30.8",
       "channel": "stable",
