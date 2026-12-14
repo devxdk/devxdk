@@ -1,0 +1,44 @@
+{
+  "artifact": {
+    "artifact_id": "16798426674",
+    "manifest_sha256": "133ef1cd937540be4f9c45cce89c9a7ae2f5f38ef9365487b7cffe71aa27198a"
+  },
+  "inputs": {},
+  "item": {
+    "component": "python",
+    "epoch": 1,
+    "line": "3.14",
+    "mode": "build",
+    "ordering_kind": "adopted",
+    "platform": "darwin/arm64",
+    "provider": "astral",
+    "recipe": "astral",
+    "revision": 1,
+    "runner": "macos-15",
+    "source_version": "3.14.11",
+    "version": "3.14.11"
+  },
+  "members": [],
+  "meta": {
+    "component": "python",
+    "epoch": 1,
+    "line": "3.14",
+    "ordering_kind": "adopted",
+    "platform": "darwin/arm64",
+    "provenance": {
+      "recipe": "python-astral",
+      "run_url": "https://github.com/devxdk/devxdk/actions/runs/49364876605",
+      "source_url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.14.11%2B20261211-aarch64-apple-darwin-install_only.tar.gz"
+    },
+    "provider": "astral",
+    "revision": 1,
+    "sha256": "a1dc7f402ad6c4939b080bf2d63ba9cd2b1a47d33d21402cec1f97c58a5d89f6",
+    "size_bytes": 24246249,
+    "source_version": "3.14.11",
+    "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.14.11%2B20261211-aarch64-apple-darwin-install_only.tar.gz",
+    "version": "3.14.11"
+  },
+  "operation_id": "49364876605",
+  "schema": 1,
+  "source_commit": "d8783774a84adb18d2689803ee0796396008c0e0"
+}
