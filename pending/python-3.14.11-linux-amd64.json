@@ -1,0 +1,14 @@
+{
+  "component": "python",
+  "epoch": 1,
+  "line": "3.14",
+  "ordering_kind": "adopted",
+  "platform": "linux/amd64",
+  "provider": "astral",
+  "revision": 1,
+  "sha256": "f6950575f0de7fd0ef59a93842fbaa104d1261b72c5264e03ca36bd5ffb08b09",
+  "size_bytes": 68343532,
+  "source_version": "3.14.11",
+  "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.14.11%2B20261211-x86_64-unknown-linux-gnu-install_only.tar.gz",
+  "version": "3.14.11"
+}
