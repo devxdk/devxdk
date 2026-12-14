@@ -1,0 +1,44 @@
+{
+  "artifact": {
+    "artifact_id": "16796981105",
+    "manifest_sha256": "b06b6cad787b05b639eaccb55a0b225cc9a7a3a2c00449f450ecb51c14f11100"
+  },
+  "inputs": {},
+  "item": {
+    "component": "python",
+    "epoch": 1,
+    "line": "3.14",
+    "mode": "build",
+    "ordering_kind": "adopted",
+    "platform": "linux/amd64",
+    "provider": "astral",
+    "recipe": "astral",
+    "revision": 1,
+    "runner": "ubuntu-22.04",
+    "source_version": "3.14.11",
+    "version": "3.14.11"
+  },
+  "members": [],
+  "meta": {
+    "component": "python",
+    "epoch": 1,
+    "line": "3.14",
+    "ordering_kind": "adopted",
+    "platform": "linux/amd64",
+    "provenance": {
+      "recipe": "python-astral",
+      "run_url": "https://github.com/devxdk/devxdk/actions/runs/49364876605",
+      "source_url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.14.11%2B20261211-x86_64-unknown-linux-gnu-install_only.tar.gz"
+    },
+    "provider": "astral",
+    "revision": 1,
+    "sha256": "f6950575f0de7fd0ef59a93842fbaa104d1261b72c5264e03ca36bd5ffb08b09",
+    "size_bytes": 68343532,
+    "source_version": "3.14.11",
+    "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.14.11%2B20261211-x86_64-unknown-linux-gnu-install_only.tar.gz",
+    "version": "3.14.11"
+  },
+  "operation_id": "49364876605",
+  "schema": 1,
+  "source_commit": "d8783774a84adb18d2689803ee0796396008c0e0"
+}
