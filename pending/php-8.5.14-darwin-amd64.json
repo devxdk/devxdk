@@ -1,0 +1,14 @@
+{
+  "component": "php",
+  "epoch": 1,
+  "line": "8.5",
+  "ordering_kind": "built",
+  "platform": "darwin/amd64",
+  "provider": "devxdk-php-spc",
+  "revision": 1,
+  "sha256": "7f8c81a121d508051d598b01a8f57650863ce68fcae2b3b9b2878b849c533180",
+  "size_bytes": 49657519,
+  "source_version": "8.5.14",
+  "url": "https://github.com/devxdk/devxdk/releases/download/php-8.5.14/php-8.5.14-darwin-amd64.tar.gz",
+  "version": "8.5.14"
+}
