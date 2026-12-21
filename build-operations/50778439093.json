@@ -1,0 +1,827 @@
+{
+  "filters": {
+    "components": "",
+    "platforms": "",
+    "version": ""
+  },
+  "force": false,
+  "id": "50778439093",
+  "legs": {
+    "php-darwin-amd64": [
+      {
+        "component": "php",
+        "epoch": 1,
+        "line": "8.4",
+        "mode": "build",
+        "ordering_kind": "built",
+        "platform": "darwin/amd64",
+        "provider": "devxdk-php-spc",
+        "recipe": "php-spc",
+        "revision": 1,
+        "runner": "macos-15-intel",
+        "source_sha256": "af98d3953944696a41a2264fbea8551170ebbcc933527dc846d93ff17849097a",
+        "source_version": "8.4.29",
+        "version": "8.4.29"
+      },
+      {
+        "component": "php",
+        "epoch": 1,
+        "line": "8.5",
+        "mode": "build",
+        "ordering_kind": "built",
+        "platform": "darwin/amd64",
+        "provider": "devxdk-php-spc",
+        "recipe": "php-spc",
+        "revision": 1,
+        "runner": "macos-15-intel",
+        "source_sha256": "d8dc44125cc86137dbd5d8fa15852ecf319705c07d67ee8068656ee385742ca1",
+        "source_version": "8.5.14",
+        "version": "8.5.14"
+      }
+    ],
+    "php-darwin-arm64": [
+      {
+        "component": "php",
+        "epoch": 1,
+        "line": "8.4",
+        "mode": "build",
+        "ordering_kind": "built",
+        "platform": "darwin/arm64",
+        "provider": "devxdk-php-spc",
+        "recipe": "php-spc",
+        "revision": 1,
+        "runner": "macos-15",
+        "source_sha256": "af98d3953944696a41a2264fbea8551170ebbcc933527dc846d93ff17849097a",
+        "source_version": "8.4.29",
+        "version": "8.4.29"
+      },
+      {
+        "component": "php",
+        "epoch": 1,
+        "line": "8.5",
+        "mode": "build",
+        "ordering_kind": "built",
+        "platform": "darwin/arm64",
+        "provider": "devxdk-php-spc",
+        "recipe": "php-spc",
+        "revision": 1,
+        "runner": "macos-15",
+        "source_sha256": "d8dc44125cc86137dbd5d8fa15852ecf319705c07d67ee8068656ee385742ca1",
+        "source_version": "8.5.14",
+        "version": "8.5.14"
+      }
+    ],
+    "php-linux-amd64": [
+      {
+        "component": "php",
+        "epoch": 1,
+        "line": "8.4",
+        "mode": "build",
+        "ordering_kind": "built",
+        "platform": "linux/amd64",
+        "provider": "devxdk-php-spc",
+        "recipe": "php-spc",
+        "revision": 1,
+        "runner": "ubuntu-22.04",
+        "source_sha256": "af98d3953944696a41a2264fbea8551170ebbcc933527dc846d93ff17849097a",
+        "source_version": "8.4.29",
+        "version": "8.4.29"
+      },
+      {
+        "component": "php",
+        "epoch": 1,
+        "line": "8.5",
+        "mode": "build",
+        "ordering_kind": "built",
+        "platform": "linux/amd64",
+        "provider": "devxdk-php-spc",
+        "recipe": "php-spc",
+        "revision": 1,
+        "runner": "ubuntu-22.04",
+        "source_sha256": "d8dc44125cc86137dbd5d8fa15852ecf319705c07d67ee8068656ee385742ca1",
+        "source_version": "8.5.14",
+        "version": "8.5.14"
+      }
+    ],
+    "php-windows-amd64": [
+      {
+        "component": "php",
+        "epoch": 1,
+        "line": "8.4",
+        "mode": "build",
+        "ordering_kind": "built",
+        "platform": "windows/amd64",
+        "provider": "devxdk-php-windows",
+        "recipe": "php-windows",
+        "revision": 1,
+        "runner": "windows-2022",
+        "source_sha256": "ed349675f2a8d34dd19867285465ee594e24157c4969c1fe7538366892f0eaa6",
+        "source_version": "8.4.29",
+        "version": "8.4.29"
+      },
+      {
+        "component": "php",
+        "epoch": 1,
+        "line": "8.5",
+        "mode": "build",
+        "ordering_kind": "built",
+        "platform": "windows/amd64",
+        "provider": "devxdk-php-windows",
+        "recipe": "php-windows",
+        "revision": 1,
+        "runner": "windows-2022",
+        "source_sha256": "4cebe0d74f4945e2713062466d5d7cd32c50868ea38bc5606fe95360d582d8ae",
+        "source_version": "8.5.14",
+        "version": "8.5.14"
+      }
+    ],
+    "postgres-linux-amd64": [
+      {
+        "component": "postgres",
+        "epoch": 1,
+        "line": "18",
+        "mode": "build",
+        "ordering_kind": "adopted",
+        "platform": "linux/amd64",
+        "provider": "theseus",
+        "recipe": "theseus",
+        "revision": 1,
+        "runner": "ubuntu-22.04",
+        "source_version": "18.7.0",
+        "version": "18.7"
+      }
+    ],
+    "postgres-windows-amd64": [
+      {
+        "component": "postgres",
+        "epoch": 1,
+        "line": "18",
+        "mode": "build",
+        "ordering_kind": "adopted",
+        "platform": "windows/amd64",
+        "provider": "theseus",
+        "recipe": "theseus",
+        "revision": 1,
+        "runner": "windows-2022",
+        "source_version": "18.7.0",
+        "version": "18.7"
+      }
+    ],
+    "python-windows-amd64": [
+      {
+        "component": "python",
+        "epoch": 1,
+        "line": "3.14",
+        "mode": "build",
+        "ordering_kind": "adopted",
+        "platform": "windows/amd64",
+        "provider": "astral",
+        "recipe": "astral",
+        "revision": 1,
+        "runner": "windows-2022",
+        "source_version": "3.14.11",
+        "version": "3.14.11"
+      }
+    ]
+  },
+  "schema": 1,
+  "source_commit": "34fc3149a47c26d4504d608c907aaff640a457ec",
+  "targets": [
+    {
+      "accepted_asset": {
+        "sha256": "3d5b7711f960e821b0e7e8de95ffb73369dc72353fbf7b6d495fe80b72850b80",
+        "size_bytes": 2976813,
+        "url": "https://github.com/devxdk/devxdk/releases/download/nginx-1.30.9/nginx-1.30.9-darwin-amd64.tar.gz"
+      },
+      "component": "nginx",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "1.30",
+      "mode": "covered",
+      "ordering_kind": "built",
+      "platform": "darwin/amd64",
+      "provider": "devxdk-nginx-unix",
+      "recipe": "nginx-unix",
+      "revision": 1,
+      "runner": "macos-15-intel",
+      "source_version": "1.30.9",
+      "version": "1.30.9"
+    },
+    {
+      "accepted_asset": {
+        "sha256": "9b8b5f164846fa2e2d2c2e6c739d3907c2bb3e439a494b5910b3fcf0e16cc390",
+        "size_bytes": 3246307,
+        "url": "https://github.com/devxdk/devxdk/releases/download/nginx-1.30.9/nginx-1.30.9-darwin-arm64.tar.gz"
+      },
+      "component": "nginx",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "1.30",
+      "mode": "covered",
+      "ordering_kind": "built",
+      "platform": "darwin/arm64",
+      "provider": "devxdk-nginx-unix",
+      "recipe": "nginx-unix",
+      "revision": 1,
+      "runner": "macos-15",
+      "source_version": "1.30.9",
+      "version": "1.30.9"
+    },
+    {
+      "accepted_asset": {
+        "sha256": "04a1acf0fd80922258bd611de49a5b9e21ec97edaa16144854a4f5096f03e101",
+        "size_bytes": 5691553,
+        "url": "https://github.com/devxdk/devxdk/releases/download/nginx-1.30.9/nginx-1.30.9-linux-amd64.tar.gz"
+      },
+      "component": "nginx",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "1.30",
+      "mode": "covered",
+      "ordering_kind": "built",
+      "platform": "linux/amd64",
+      "provider": "devxdk-nginx-unix",
+      "recipe": "nginx-unix",
+      "revision": 1,
+      "runner": "ubuntu-22.04",
+      "source_version": "1.30.9",
+      "version": "1.30.9"
+    },
+    {
+      "component": "php",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "8.4",
+      "mode": "build",
+      "ordering_kind": "built",
+      "platform": "darwin/amd64",
+      "provider": "devxdk-php-spc",
+      "recipe": "php-spc",
+      "revision": 1,
+      "runner": "macos-15-intel",
+      "source_sha256": "af98d3953944696a41a2264fbea8551170ebbcc933527dc846d93ff17849097a",
+      "source_version": "8.4.29",
+      "version": "8.4.29"
+    },
+    {
+      "component": "php",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "8.4",
+      "mode": "build",
+      "ordering_kind": "built",
+      "platform": "darwin/arm64",
+      "provider": "devxdk-php-spc",
+      "recipe": "php-spc",
+      "revision": 1,
+      "runner": "macos-15",
+      "source_sha256": "af98d3953944696a41a2264fbea8551170ebbcc933527dc846d93ff17849097a",
+      "source_version": "8.4.29",
+      "version": "8.4.29"
+    },
+    {
+      "component": "php",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "8.4",
+      "mode": "build",
+      "ordering_kind": "built",
+      "platform": "linux/amd64",
+      "provider": "devxdk-php-spc",
+      "recipe": "php-spc",
+      "revision": 1,
+      "runner": "ubuntu-22.04",
+      "source_sha256": "af98d3953944696a41a2264fbea8551170ebbcc933527dc846d93ff17849097a",
+      "source_version": "8.4.29",
+      "version": "8.4.29"
+    },
+    {
+      "component": "php",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "8.4",
+      "mode": "build",
+      "ordering_kind": "built",
+      "platform": "windows/amd64",
+      "provider": "devxdk-php-windows",
+      "recipe": "php-windows",
+      "revision": 1,
+      "runner": "windows-2022",
+      "source_sha256": "ed349675f2a8d34dd19867285465ee594e24157c4969c1fe7538366892f0eaa6",
+      "source_version": "8.4.29",
+      "version": "8.4.29"
+    },
+    {
+      "component": "php",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "8.5",
+      "mode": "build",
+      "ordering_kind": "built",
+      "platform": "darwin/amd64",
+      "provider": "devxdk-php-spc",
+      "recipe": "php-spc",
+      "revision": 1,
+      "runner": "macos-15-intel",
+      "source_sha256": "d8dc44125cc86137dbd5d8fa15852ecf319705c07d67ee8068656ee385742ca1",
+      "source_version": "8.5.14",
+      "version": "8.5.14"
+    },
+    {
+      "component": "php",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "8.5",
+      "mode": "build",
+      "ordering_kind": "built",
+      "platform": "darwin/arm64",
+      "provider": "devxdk-php-spc",
+      "recipe": "php-spc",
+      "revision": 1,
+      "runner": "macos-15",
+      "source_sha256": "d8dc44125cc86137dbd5d8fa15852ecf319705c07d67ee8068656ee385742ca1",
+      "source_version": "8.5.14",
+      "version": "8.5.14"
+    },
+    {
+      "component": "php",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "8.5",
+      "mode": "build",
+      "ordering_kind": "built",
+      "platform": "linux/amd64",
+      "provider": "devxdk-php-spc",
+      "recipe": "php-spc",
+      "revision": 1,
+      "runner": "ubuntu-22.04",
+      "source_sha256": "d8dc44125cc86137dbd5d8fa15852ecf319705c07d67ee8068656ee385742ca1",
+      "source_version": "8.5.14",
+      "version": "8.5.14"
+    },
+    {
+      "component": "php",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "8.5",
+      "mode": "build",
+      "ordering_kind": "built",
+      "platform": "windows/amd64",
+      "provider": "devxdk-php-windows",
+      "recipe": "php-windows",
+      "revision": 1,
+      "runner": "windows-2022",
+      "source_sha256": "4cebe0d74f4945e2713062466d5d7cd32c50868ea38bc5606fe95360d582d8ae",
+      "source_version": "8.5.14",
+      "version": "8.5.14"
+    },
+    {
+      "accepted_asset": {
+        "sha256": "9cd649259d6bf4af60a235e772c83853df215b63f4c1967c2eed7f9376aefb89",
+        "size_bytes": 92187545,
+        "url": "https://github.com/theseus-rs/postgresql-binaries/releases/download/18.7.0/postgresql-18.7.0-x86_64-apple-darwin.tar.gz"
+      },
+      "component": "postgres",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "18",
+      "mode": "covered",
+      "ordering_kind": "adopted",
+      "platform": "darwin/amd64",
+      "provider": "theseus",
+      "recipe": "theseus",
+      "revision": 1,
+      "runner": "macos-15-intel",
+      "source_version": "18.7.0",
+      "version": "18.7"
+    },
+    {
+      "accepted_asset": {
+        "sha256": "86456c0ed99d2466524eaa074db6580cf7d748b91042e252c83eaca9a9d216e7",
+        "size_bytes": 88965986,
+        "url": "https://github.com/theseus-rs/postgresql-binaries/releases/download/18.7.0/postgresql-18.7.0-aarch64-apple-darwin.tar.gz"
+      },
+      "component": "postgres",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "18",
+      "mode": "covered",
+      "ordering_kind": "adopted",
+      "platform": "darwin/arm64",
+      "provider": "theseus",
+      "recipe": "theseus",
+      "revision": 1,
+      "runner": "macos-15",
+      "source_version": "18.7.0",
+      "version": "18.7"
+    },
+    {
+      "component": "postgres",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "18",
+      "mode": "build",
+      "ordering_kind": "adopted",
+      "platform": "linux/amd64",
+      "provider": "theseus",
+      "recipe": "theseus",
+      "revision": 1,
+      "runner": "ubuntu-22.04",
+      "source_version": "18.7.0",
+      "version": "18.7"
+    },
+    {
+      "component": "postgres",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "18",
+      "mode": "build",
+      "ordering_kind": "adopted",
+      "platform": "windows/amd64",
+      "provider": "theseus",
+      "recipe": "theseus",
+      "revision": 1,
+      "runner": "windows-2022",
+      "source_version": "18.7.0",
+      "version": "18.7"
+    },
+    {
+      "accepted_asset": {
+        "sha256": "067abf4b71995b7f00f86039caffad7e6cdf7589ab30d70a08aecde139b218bd",
+        "size_bytes": 24106752,
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.14.11%2B20261211-x86_64-apple-darwin-install_only.tar.gz"
+      },
+      "component": "python",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "3.14",
+      "mode": "covered",
+      "ordering_kind": "adopted",
+      "platform": "darwin/amd64",
+      "provider": "astral",
+      "recipe": "astral",
+      "revision": 1,
+      "runner": "macos-15-intel",
+      "source_version": "3.14.11",
+      "version": "3.14.11"
+    },
+    {
+      "accepted_asset": {
+        "sha256": "a1dc7f402ad6c4939b080bf2d63ba9cd2b1a47d33d21402cec1f97c58a5d89f6",
+        "size_bytes": 24246249,
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.14.11%2B20261211-aarch64-apple-darwin-install_only.tar.gz"
+      },
+      "component": "python",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "3.14",
+      "mode": "covered",
+      "ordering_kind": "adopted",
+      "platform": "darwin/arm64",
+      "provider": "astral",
+      "recipe": "astral",
+      "revision": 1,
+      "runner": "macos-15",
+      "source_version": "3.14.11",
+      "version": "3.14.11"
+    },
+    {
+      "accepted_asset": {
+        "sha256": "f6950575f0de7fd0ef59a93842fbaa104d1261b72c5264e03ca36bd5ffb08b09",
+        "size_bytes": 68343532,
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.14.11%2B20261211-x86_64-unknown-linux-gnu-install_only.tar.gz"
+      },
+      "component": "python",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "3.14",
+      "mode": "covered",
+      "ordering_kind": "adopted",
+      "platform": "linux/amd64",
+      "provider": "astral",
+      "recipe": "astral",
+      "revision": 1,
+      "runner": "ubuntu-22.04",
+      "source_version": "3.14.11",
+      "version": "3.14.11"
+    },
+    {
+      "component": "python",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "3.14",
+      "mode": "build",
+      "ordering_kind": "adopted",
+      "platform": "windows/amd64",
+      "provider": "astral",
+      "recipe": "astral",
+      "revision": 1,
+      "runner": "windows-2022",
+      "source_version": "3.14.11",
+      "version": "3.14.11"
+    },
+    {
+      "accepted_asset": {
+        "sha256": "b39ef5fba30161094a4c1ac7714affba3919434aa739351b874bf83dbf1a042c",
+        "size_bytes": 11905016,
+        "url": "https://github.com/devxdk/devxdk/releases/download/redis-8.8.0/redis-8.8.0-darwin-amd64.tar.gz"
+      },
+      "component": "redis",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "8",
+      "mode": "covered",
+      "ordering_kind": "built",
+      "platform": "darwin/amd64",
+      "provider": "devxdk-redis-unix",
+      "recipe": "redis-unix",
+      "revision": 1,
+      "runner": "macos-15-intel",
+      "source_sha256": "88422181efb0c9c0abba332e3e391d409e1e13714b838931669235e5796f704b",
+      "source_version": "8.8.0",
+      "version": "8.8.0"
+    },
+    {
+      "accepted_asset": {
+        "sha256": "b2b75362010627c2d6cb125195ba276e2d5b800fecb380425a220cb2bfa8eaff",
+        "size_bytes": 12824518,
+        "url": "https://github.com/devxdk/devxdk/releases/download/redis-8.8.0/redis-8.8.0-darwin-arm64.tar.gz"
+      },
+      "component": "redis",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "8",
+      "mode": "covered",
+      "ordering_kind": "built",
+      "platform": "darwin/arm64",
+      "provider": "devxdk-redis-unix",
+      "recipe": "redis-unix",
+      "revision": 1,
+      "runner": "macos-15",
+      "source_sha256": "88422181efb0c9c0abba332e3e391d409e1e13714b838931669235e5796f704b",
+      "source_version": "8.8.0",
+      "version": "8.8.0"
+    },
+    {
+      "accepted_asset": {
+        "sha256": "b4a4c15e8d8ea5c88f4e8763035b25bc78841ae92418b24542f78dc5931a2f7d",
+        "size_bytes": 22987906,
+        "url": "https://github.com/devxdk/devxdk/releases/download/redis-8.8.0/redis-8.8.0-linux-amd64.tar.gz"
+      },
+      "component": "redis",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "8",
+      "mode": "covered",
+      "ordering_kind": "built",
+      "platform": "linux/amd64",
+      "provider": "devxdk-redis-unix",
+      "recipe": "redis-unix",
+      "revision": 1,
+      "runner": "ubuntu-22.04",
+      "source_sha256": "88422181efb0c9c0abba332e3e391d409e1e13714b838931669235e5796f704b",
+      "source_version": "8.8.0",
+      "version": "8.8.0"
+    },
+    {
+      "accepted_asset": {
+        "sha256": "80044b270ba7ab7fee7664f13bb28ba597c2fc15e938af1f1847d86b847df50a",
+        "size_bytes": 20539735,
+        "url": "https://github.com/devxdk/devxdk/releases/download/redis-8.8.0/redis-8.8.0-windows-amd64.zip"
+      },
+      "component": "redis",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "8",
+      "mode": "covered",
+      "ordering_kind": "built",
+      "platform": "windows/amd64",
+      "provider": "devxdk-redis-msys2",
+      "recipe": "redis-msys2",
+      "revision": 1,
+      "runner": "windows-2022",
+      "source_sha256": "88422181efb0c9c0abba332e3e391d409e1e13714b838931669235e5796f704b",
+      "source_version": "8.8.0",
+      "version": "8.8.0"
+    },
+    {
+      "accepted_asset": {
+        "sha256": "66730e104cc79f08a4eebfba26798127994840b21d68d82b9ee242c827b70da8",
+        "size_bytes": 13566962,
+        "url": "https://github.com/devxdk/devxdk/releases/download/valkey-9.1.0/valkey-9.1.0-darwin-amd64.tar.gz"
+      },
+      "component": "valkey",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "9",
+      "mode": "covered",
+      "ordering_kind": "built",
+      "platform": "darwin/amd64",
+      "provider": "devxdk-valkey-unix",
+      "recipe": "valkey-unix",
+      "revision": 1,
+      "runner": "macos-15-intel",
+      "source_sha256": "7789fe1df257774457bafb4c1d56c9f7020c3879a7f5b4234af9030b2bd82dfd",
+      "source_version": "9.1.0",
+      "version": "9.1.0"
+    },
+    {
+      "accepted_asset": {
+        "sha256": "be1051e5e6329cbf1c6a7fa918d12f23cefed7e91e4bf2abcb0d563f81040656",
+        "size_bytes": 14260297,
+        "url": "https://github.com/devxdk/devxdk/releases/download/valkey-9.1.0/valkey-9.1.0-darwin-arm64.tar.gz"
+      },
+      "component": "valkey",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "9",
+      "mode": "covered",
+      "ordering_kind": "built",
+      "platform": "darwin/arm64",
+      "provider": "devxdk-valkey-unix",
+      "recipe": "valkey-unix",
+      "revision": 1,
+      "runner": "macos-15",
+      "source_sha256": "7789fe1df257774457bafb4c1d56c9f7020c3879a7f5b4234af9030b2bd82dfd",
+      "source_version": "9.1.0",
+      "version": "9.1.0"
+    },
+    {
+      "accepted_asset": {
+        "sha256": "b44bab7f6169f809d46f3a298216778d4e1e67e3ac01e8172bf8245c809662e5",
+        "size_bytes": 21707654,
+        "url": "https://github.com/devxdk/devxdk/releases/download/valkey-9.1.0/valkey-9.1.0-linux-amd64.tar.gz"
+      },
+      "component": "valkey",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "9",
+      "mode": "covered",
+      "ordering_kind": "built",
+      "platform": "linux/amd64",
+      "provider": "devxdk-valkey-unix",
+      "recipe": "valkey-unix",
+      "revision": 1,
+      "runner": "ubuntu-22.04",
+      "source_sha256": "7789fe1df257774457bafb4c1d56c9f7020c3879a7f5b4234af9030b2bd82dfd",
+      "source_version": "9.1.0",
+      "version": "9.1.0"
+    },
+    {
+      "accepted_asset": {
+        "sha256": "1ae52d5616711879c3519f0b5f0e321711ff7dbc75c3d01d9bfd29138e30e5d7",
+        "size_bytes": 18634994,
+        "url": "https://github.com/devxdk/devxdk/releases/download/valkey-9.1.0/valkey-9.1.0-windows-amd64.zip"
+      },
+      "component": "valkey",
+      "coverage_platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "epoch": 1,
+      "line": "9",
+      "mode": "covered",
+      "ordering_kind": "built",
+      "platform": "windows/amd64",
+      "provider": "devxdk-valkey-msys2",
+      "recipe": "valkey-msys2",
+      "revision": 1,
+      "runner": "windows-2022",
+      "source_sha256": "7789fe1df257774457bafb4c1d56c9f7020c3879a7f5b4234af9030b2bd82dfd",
+      "source_version": "9.1.0",
+      "version": "9.1.0"
+    }
+  ]
+}
