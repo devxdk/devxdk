@@ -1,0 +1,14 @@
+{
+  "component": "php",
+  "epoch": 1,
+  "line": "8.4",
+  "ordering_kind": "built",
+  "platform": "linux/amd64",
+  "provider": "devxdk-php-spc",
+  "revision": 1,
+  "sha256": "cae7099b12b23fb39a0cc0f6e4ef401aef244b71f5e5015645e3303df615f168",
+  "size_bytes": 47867729,
+  "source_version": "8.4.29",
+  "url": "https://github.com/devxdk/devxdk/releases/download/php-8.4.29/php-8.4.29-linux-amd64.tar.gz",
+  "version": "8.4.29"
+}

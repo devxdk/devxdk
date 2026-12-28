@@ -1,0 +1,14 @@
+{
+  "component": "php",
+  "epoch": 1,
+  "line": "8.5",
+  "ordering_kind": "built",
+  "platform": "linux/amd64",
+  "provider": "devxdk-php-spc",
+  "revision": 1,
+  "sha256": "9a1cf53460fbd5afe7336e953cd5b03bb8503b67235e2cc15c8d128e0fe9dfbc",
+  "size_bytes": 48561241,
+  "source_version": "8.5.14",
+  "url": "https://github.com/devxdk/devxdk/releases/download/php-8.5.14/php-8.5.14-linux-amd64.tar.gz",
+  "version": "8.5.14"
+}
