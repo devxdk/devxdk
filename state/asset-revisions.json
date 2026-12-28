@@ -597,6 +597,21 @@
           "source_version": "8.4.29",
           "status": "active",
           "url": "https://github.com/devxdk/devxdk/releases/download/php-8.4.29/php-8.4.29-darwin-arm64.tar.gz"
+        },
+        "linux/amd64": {
+          "channel": "stable",
+          "epoch": 1,
+          "key": "1",
+          "kind": "built",
+          "line": "8.4",
+          "provider": "devxdk-php-spc",
+          "released_at": "2026-12-21",
+          "revoked": false,
+          "sha256": "cae7099b12b23fb39a0cc0f6e4ef401aef244b71f5e5015645e3303df615f168",
+          "size_bytes": 47867729,
+          "source_version": "8.4.29",
+          "status": "active",
+          "url": "https://github.com/devxdk/devxdk/releases/download/php-8.4.29/php-8.4.29-linux-amd64.tar.gz"
         }
       },
       "8.5.10": {
@@ -832,6 +847,21 @@
           "source_version": "8.5.14",
           "status": "active",
           "url": "https://github.com/devxdk/devxdk/releases/download/php-8.5.14/php-8.5.14-darwin-arm64.tar.gz"
+        },
+        "linux/amd64": {
+          "channel": "stable",
+          "epoch": 1,
+          "key": "1",
+          "kind": "built",
+          "line": "8.5",
+          "provider": "devxdk-php-spc",
+          "released_at": "2026-12-21",
+          "revoked": false,
+          "sha256": "9a1cf53460fbd5afe7336e953cd5b03bb8503b67235e2cc15c8d128e0fe9dfbc",
+          "size_bytes": 48561241,
+          "source_version": "8.5.14",
+          "status": "active",
+          "url": "https://github.com/devxdk/devxdk/releases/download/php-8.5.14/php-8.5.14-linux-amd64.tar.gz"
         }
       },
       "8.5.8": {

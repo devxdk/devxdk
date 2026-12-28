@@ -2,13 +2,18 @@
   "name": "php",
   "display_name": "PHP",
   "kind": "runtime",
-  "revision": 7,
+  "revision": 8,
   "releases": [
     {
       "version": "8.5.14",
       "channel": "stable",
       "released_at": "2026-12-21",
       "platforms": {
+        "linux/amd64": {
+          "url": "https://github.com/devxdk/devxdk/releases/download/php-8.5.14/php-8.5.14-linux-amd64.tar.gz",
+          "sha256": "9a1cf53460fbd5afe7336e953cd5b03bb8503b67235e2cc15c8d128e0fe9dfbc",
+          "size_bytes": 48561241
+        },
         "darwin/amd64": {
           "url": "https://github.com/devxdk/devxdk/releases/download/php-8.5.14/php-8.5.14-darwin-amd64.tar.gz",
           "sha256": "7f8c81a121d508051d598b01a8f57650863ce68fcae2b3b9b2878b849c533180",
@@ -158,6 +163,11 @@
       "channel": "stable",
       "released_at": "2026-12-21",
       "platforms": {
+        "linux/amd64": {
+          "url": "https://github.com/devxdk/devxdk/releases/download/php-8.4.29/php-8.4.29-linux-amd64.tar.gz",
+          "sha256": "cae7099b12b23fb39a0cc0f6e4ef401aef244b71f5e5015645e3303df615f168",
+          "size_bytes": 47867729
+        },
         "darwin/amd64": {
           "url": "https://github.com/devxdk/devxdk/releases/download/php-8.4.29/php-8.4.29-darwin-amd64.tar.gz",
           "sha256": "89200b3a55871d9db6684e7fbebf74f0ad78dedad69e395d9e1f77f454f876d0",
